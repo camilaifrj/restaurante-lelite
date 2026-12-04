@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 500 350">
+<rect width="500" height="350" fill="#eee9df"/><circle cx="250" cy="170" r="105" fill="#fff" stroke="#d5b34c" stroke-width="5"/>
+<circle cx="250" cy="170" r="78" fill="#f7f1e5"/><path d="M190 175 Q250 100 310 175 Q250 245 190 175" fill="#790d16" opacity=".75"/>
+<text x="250" y="315" text-anchor="middle" font-family="Georgia" font-size="22" fill="#790d16">LELITÉ</text></svg>
